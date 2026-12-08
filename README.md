@@ -12,7 +12,7 @@ I am a Health Data Analyst with a **BSc in Statistics** and an **MSc in Public H
 - **Communication and visualisation:** clear, publication-ready tables, figures, and narratives for stakeholders
 
 ### Tools and methods
-I use **REDCap**, **SQL**, **Stata**, **Python**, **R**, **Power BI**, **Tableau** and **NVivo** to build reproducible workflows for data preparation, analysis, and reporting. I emphasize robust data validation, ethical handling of sensitive information (de-identification/aggregation), and transparent methodology.
+I use **REDCap**, **SQL**, **Stata**, **Python**, **R**, **Power BI**, **Tableau** and **NVivo** to build reproducible workflows for data preparation, analysis, visualisations and reporting. I emphasize robust data validation, ethical handling of sensitive information (de-identification/aggregation), and transparent methodology.
 
 ### Projects
 - [Grading-Lumbar](https://github.com/Tobi-Kojeku/Grading-Lumbar)
