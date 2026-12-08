@@ -1,4 +1,4 @@
-## Hi, I’m Tobi 👋
+## Hi, I’m OluwaTobi 👋
 I am a Health Data Analyst with a **BSc in Statistics** and an **MSc in Public Health**. My work focuses on transforming health data into actionable evidence across **medical research**, **MEAL (Monitoring, Evaluation, Accountability & Learning)**, and **healthcare service improvement**. I collaborate closely with researchers, clinicians, and hospital unit leaders supporting statistical analysis, study design, and the interpretation of results for publication and service decision-making.
 * 🌍  I'm based in New Zealand
 * ✉️  You can contact me at [ade\_kojeku@yahoo.com](mailto:ade_kojeku@yahoo.com)
